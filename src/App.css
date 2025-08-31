@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 18px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  line-height: 1.5;
+  background-color: #e8f0fe;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #e8f0fe;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  height: 80px;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 2rem;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: black;
+  white-space: nowrap;
+  border: 2px solid black;
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+}
+
+.logo span {
+  color: red;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  white-space: nowrap;
+}
+
+nav a {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: black;
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+}
+
+nav a:hover {
+  color: crimson;
+}
+
+.home-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  padding-top: 100px;
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.home1 {
+  max-width: 50%;
+  padding-left: 2rem;
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+
+.home1 h2 span {
+  font-size: 2.2rem;
+  color: rgb(223, 42, 42);
+  margin-bottom: 0.5rem;
+}
+
+.home1 h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+#para2 {
+  text-align: left;
+}
+
+.home-image {
+  flex: 1;
+  text-align: center;
+  padding: 2rem;
+  animation: fadeInUp 1.4s ease-out forwards;
+}
+
+.home-image img {
+  width: 250px;
+  border-radius: 50%;
+  border: 4px solid #ccc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* From Uiverse.io by barisdogansutcu */ 
+.hire-btn {
+  margin-top: 20px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 10px;
+ font-family: inherit;
+ font-size: 15px;
+ font-weight: 800;
+ text-transform: uppercase;
+ letter-spacing: 0.4px;
+ color: 	#1e3a8a;
+ background-color: #dbeafe;
+ border-style: solid;
+ border-width: 2px 2px 2px 2px;
+ border-color: rgba(255, 255, 255, 0.333);
+ border-radius: 40px 40px 40px 40px;
+ padding: 16px 24px 16px 28px;
+ transform: translate(0px, 0px) rotate(0deg);
+ transition: 0.2s;
+ box-shadow: -4px -2px 16px 0px #ffffff, 4px 2px 16px 0px rgb(95 157 231 / 48%);
+}
+
+.hire-btn:hover {
+ color: 	#1e3a8a;
+ background-color:	#bfdbfe;
+ box-shadow: -2px -1px 8px 0px #ffffff, 2px 1px 8px 0px rgb(95 157 231 / 48%);
+}
+
+button:active {
+ box-shadow: none;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
