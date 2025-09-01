@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Portfolio/static/css/main.1e77e9a0.css",
+    "main.js": "/Portfolio/static/js/main.340721c9.js",
+    "static/media/food-waste.png": "/Portfolio/static/media/food-waste.1c7473e369f254f51382.png",
+    "static/media/typing-game.png": "/Portfolio/static/media/typing-game.a2e77138de793b5a3fa7.png",
+    "static/media/calculator.png": "/Portfolio/static/media/calculator.40721415ef57a8b28e76.png",
+    "static/media/sowth.jpg": "/Portfolio/static/media/sowth.8f3e1250dfc4a7a83bd6.jpg",
+    "index.html": "/Portfolio/index.html",
+    "main.1e77e9a0.css.map": "/Portfolio/static/css/main.1e77e9a0.css.map",
+    "main.340721c9.js.map": "/Portfolio/static/js/main.340721c9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e77e9a0.css",
+    "static/js/main.340721c9.js"
+  ]
+}
